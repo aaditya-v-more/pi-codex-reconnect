@@ -1,0 +1,39 @@
+{
+  "name": "pi-codex-reconnect",
+  "version": "0.1.0",
+  "description": "Puts a Pi Codex session back on its WebSocket on the request after the socket drops, instead of leaving it on SSE",
+  "keywords": [
+    "pi-package",
+    "pi",
+    "extension",
+    "codex",
+    "websocket"
+  ],
+  "license": "MIT",
+  "author": "Aaditya Vitthal More",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/aaditya-v-more/pi-codex-reconnect.git"
+  },
+  "type": "module",
+  "files": [
+    "index.ts"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.ts",
+    "test:pi": "node test/real-pi.mjs"
+  },
+  "pi": {
+    "extensions": [
+      "./index.ts"
+    ]
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": ">=1.7.0"
+  },
+  "peerDependenciesMeta": {
+    "@earendil-works/pi-coding-agent": {
+      "optional": true
+    }
+  }
+}
